@@ -1,0 +1,31 @@
+import greenfoot.*;  // (World, Actor, GreenfootImage, Greenfoot and MouseInfo)
+
+/**
+ * Write a description of class Days here.
+ * 
+ * @author (your name) 
+ * @version (a version number or a date)
+ */
+public class Days extends Actor
+{
+    /**
+     * Act - do whatever the Days wants to do. This method is called whenever
+     * the 'Act' or 'Run' button gets pressed in the environment.
+     */
+    MyWorld world;
+    public Days(MyWorld world)
+    {
+        getImage().scale(100, 100);
+        getImage().clear();
+        this.world = world;
+    }
+    
+    public void act()
+    {
+        if (Greenfoot.mouseClicked(this) && world.colour != null)
+        {
+            getImage().setColor(world.colour);
+            getImage().fillRect(0, 0, 100, 100);
+        }
+    }
+}
